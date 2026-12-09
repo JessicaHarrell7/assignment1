@@ -131,25 +131,18 @@ img {
     justify-content: center;
   }
 }
-.home-pros .pros-list {
-  width: 350px;
-  max-width: 100%;
-  align-self: flex-start !important;
-  text-align: left !important;
-  margin: 0 !important;
-}
-
-.home-pros .pros-list ul {
+.home-pros ul {
+  align-self: flex-start;
   display: block;
   text-align: left !important;
+  margin-left: 0;
+  margin-right: auto;
   padding-left: 25px;
-  margin: 0;
+  width: 350px;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
-.home-pros .pros-list li {
-  text-align: left !important;
-}
-
-.home-pros .pros-list li {
+.home-pros li {
   text-align: left !important;
 }
