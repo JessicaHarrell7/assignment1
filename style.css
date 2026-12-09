@@ -106,11 +106,15 @@ img {
     flex-wrap: wrap;
     justify-content: center;
   }
-	.pro {
-    margin-top: 10px;
+.pro {
+    margin-top: 0;
 }
 
 .pro h3 {
-    margin-top: 10px;
+    margin-top: 0;
+}
+
+.pro p {
+    margin-bottom: 5px;
 }
 }
