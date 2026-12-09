@@ -142,19 +142,20 @@ img {
     height: 140px;
   }
 }
-.home-pros .pros-list {
-  width: 350px;
-  margin: 0 auto;
+.pros-list {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.pros-list ul {
+  text-align: left;
+  width: 250px;
+  padding-left: 25px;
+  margin: 0;
+}
+
+.pros-list li {
   text-align: left;
 }
 
-.home-pros .pros-list ul {
-  width: 100%;
-  margin: 0;
-  padding-left: 25px;
-  box-sizing: border-box;
-  text-align: left;
-}
-.home-pros {
-  background-color: yellow !important;
-}
