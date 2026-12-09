@@ -107,8 +107,9 @@ img {
     justify-content: center;
   }
 .pro-info img {
-  width: 200px;
-  height: 150px;
-  object-fit: cover;
+    width: 200px;
+    height: 150px;
+    max-width: 200px;
+    object-fit: cover;
 }
 }
