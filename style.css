@@ -2,38 +2,41 @@ body {
   font-family: 'Oxygen Mono', monospace;
   line-height: 1.5;
   background-color: #ffebf5;
+  color: black;
   margin: 0;
 }
+
+/* HEADER */
 header {
   top: 0;
   position: sticky;
   background-color: white;
   padding: 11px 21px;
   box-shadow: 0 2px 5px #ff96cb;
- display: flex;
- justify-content: space-between;
- align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
+
 .header-links {
   display: flex;
   align-items: center;
   gap: 16px;
 }
-.pro-info ul {
-  text-align: left;
-  margin: auto;
-  padding-left: 25px;
-}
+
+/* NAVIGATION */
 nav a {
   color: #ff96cb;
   padding: 6px;
   text-decoration: none;
 }
+
 nav a:hover {
   background-color: #f4cfff;
   color: black;
   text-decoration: none;
 }
+
 nav ul {
   padding: 0;
   margin: 0;
@@ -41,7 +44,9 @@ nav ul {
   display: flex;
   gap: 16px;
 }
-main, section {
+
+/* MAIN CONTENT */
+main {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -49,24 +54,35 @@ main, section {
   padding: 20px;
   margin: 0;
 }
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+
+/* FOOTER */
 footer {
   background-color: white;
   padding: 10px;
   box-shadow: 0 2px 5px #ff96cb;
 }
 
-/* theme button */
+/* THEME BUTTON */
 #theme-toggle {
-	background: #ff96cb;
-	border: none;
-	border-radius: 20px;
-	padding: 8px 16px;
-	margin-bottom: 0px;
-	cursor: pointer;
+  background: #ff96cb;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  margin-bottom: 0;
+  cursor: pointer;
   font-family: 'Oxygen Mono', monospace;
 }
 
-/* adding the dark mode */
+/* DARK MODE */
 body.dark {
   background: black;
   color: white;
@@ -76,30 +92,43 @@ body.dark #theme-toggle {
   background: #66113c;
   color: white;
 }
+
 body.dark header {
-	background: black;
-	color: white;
-	}
+  background: black;
+  color: white;
+}
+
 body.dark footer {
-	background: black;
-	color: white;
-}  
+  background: black;
+  color: white;
+}
+
+/* IMAGES */
 img {
   max-width: 100%;
   height: auto;
 }
+
+/* ABOUT AND PAST PROFESSIONAL DANCERS */
 .pro-info {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 15px;
+  width: 100%;
 }
 
 .pro-info ul {
-  width: 350px;
+  width: 500px;
+  max-width: 100%;
+  box-sizing: border-box;
   text-align: left;
   margin: 0 auto;
   padding-left: 25px;
+}
+
+.pro-info li {
+  text-align: left;
 }
 
 .pro-info img {
@@ -109,6 +138,32 @@ img {
   object-fit: cover;
   flex-shrink: 0;
 }
+
+/* HOME PAGE PROFESSIONAL DANCERS LIST */
+.home-pros {
+  background-color: #ffebf5;
+  color: black;
+}
+
+.pros-list {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.pros-list ul {
+  text-align: left;
+  width: 250px;
+  padding-left: 25px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.pros-list li {
+  text-align: left;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
 @media (max-width: 767px) {
   header {
     flex-wrap: wrap;
@@ -141,25 +196,9 @@ img {
     max-width: 180px;
     height: 140px;
   }
-}
-.pros-list {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-}
 
-.pros-list ul {
-  text-align: left;
-  width: 250px;
-  padding-left: 25px;
-  margin: 0 auto;
-  box-sizing: border-box;
-}
-
-.pros-list li {
-  text-align: left;
-}
-.home-pros {
-  background-color: #ffebf5;
-  color: black;
+  .pros-list ul {
+    width: 250px;
+    max-width: 100%;
+  }
 }
