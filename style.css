@@ -9,6 +9,14 @@ header {
   background-color: white;
   padding: 5px 10px;
   box-shadow: 0 2px 5px #ff96cb;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+.header-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 section ul {
   text-align: left;
@@ -30,7 +38,7 @@ nav ul {
   margin: 0;
   list-style: none;
   display: flex;
-  gap: 15px;
+  gap: 16px;
 }
 main, section {
   display: flex;
@@ -52,7 +60,7 @@ footer {
 	border: none;
 	border-radius: 20px;
 	padding: 8px 16px;
-	margin-bottom: 16px;
+	margin-bottom: 0px;
 	cursor: pointer;
   font-family: 'Oxygen Mono', monospace;
 }
@@ -75,9 +83,3 @@ body.dark footer {
 	background: black;
 	color: white;
 }
-
-
-
-	
-
-	
