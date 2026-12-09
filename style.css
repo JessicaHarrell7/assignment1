@@ -96,7 +96,9 @@ img {
 }
 
 .pro-info ul {
-  width: 350px;
+  width: 600px;
+  max-width: 100%;
+  box-sizing: border-box;
   text-align: left;
   margin: 0 auto;
   padding-left: 25px;
