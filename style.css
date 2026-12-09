@@ -131,18 +131,32 @@ img {
     justify-content: center;
   }
 }
-.home-pros ul {
-  align-self: flex-start;
-  display: block;
-  text-align: left !important;
-  margin-left: 0;
-  margin-right: auto;
-  padding-left: 25px;
-  width: 350px;
-  max-width: 100%;
-  box-sizing: border-box;
+.home-pros {
+  align-items: stretch;
 }
 
-.home-pros li {
-  text-align: left !important;
+.home-pros h2,
+.home-pros p {
+  text-align: center;
+}
+
+.home-pros .pros-list {
+  display: block;
+  width: 350px;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  align-self: flex-start;
+}
+
+.home-pros .pros-list ul {
+  display: block;
+  list-style-type: disc;
+  text-align: left;
+  padding-left: 40px;
+  margin: 0;
+}
+
+.home-pros .pros-list li {
+  text-align: left;
 }
