@@ -9,4 +9,4 @@ document.addEventListener('DOMContentLoaded', function () {
   } else {
     themeToggle.textContent = 'Dark Mode'; }
   });
-});
+}); 
