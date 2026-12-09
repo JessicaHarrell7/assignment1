@@ -142,3 +142,16 @@ img {
     height: 140px;
   }
 }
+.home-pros .pros-list {
+  width: 350px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.home-pros .pros-list ul {
+  width: 100%;
+  margin: 0;
+  padding-left: 25px;
+  box-sizing: border-box;
+  text-align: left;
+}
