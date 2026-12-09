@@ -132,16 +132,21 @@ img {
   }
 }
 .home-pros .pros-list {
+  width: 100%;
   display: flex;
   justify-content: center;
-  width: 100%;
+  align-items: center;
 }
 
 .home-pros .pros-list ul {
-  display: block;
   width: 250px;
-  margin: 0 auto;
+  margin: 0;
   padding-left: 25px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.home-pros .pros-list li {
   text-align: left;
 }
 
