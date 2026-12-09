@@ -131,29 +131,3 @@ img {
     justify-content: center;
   }
 }
-  .home-pros {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.home-pros .pros-list {
-  width: 350px;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.home-pros .pros-list ul {
-  display: block;
-  width: 100%;
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-  list-style-position: inside;
-  text-align: left;
-}
-
-.home-pros .pros-list li {
-  text-align: left;
-}
