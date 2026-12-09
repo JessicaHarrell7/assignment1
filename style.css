@@ -112,8 +112,12 @@ img {
 }
 
 .home-pros ul {
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
   text-align: left;
-  align-self: flex-start;
+  padding-left: 25px;
+  margin: 0;
 }
 
 @media (max-width: 767px) {
