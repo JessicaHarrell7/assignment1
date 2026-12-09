@@ -1,5 +1,5 @@
 body {
-  font-family: Georgia, serif;
+  font-family: 'Oxygen Mono', monospace;
   line-height: 1.5;
   background-color: #ffebf5;
 }
@@ -54,7 +54,7 @@ footer {
 	padding: 8px 16px;
 	margin-bottom: 16px;
 	cursor: pointer;
-  font-family: Georgia, serif;
+  font-family: 'Oxygen Mono', monospace;
 }
 
 /* adding the dark mode */
