@@ -114,15 +114,23 @@ img {
 .home-pros .pros-list {
   width: 350px;
   max-width: 100%;
+  align-self: center;
   text-align: left;
 }
 
 .home-pros .pros-list ul {
+  width: 100%;
   text-align: left;
   padding-left: 25px;
   margin: 0;
+  box-sizing: border-box;
 }
 
+.home-pros .pros-list li {
+  text-align: left;
+}
+
+/* Mobile layout */
 @media (max-width: 767px) {
   header {
     flex-wrap: wrap;
