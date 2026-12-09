@@ -2,12 +2,13 @@ body {
   font-family: 'Oxygen Mono', monospace;
   line-height: 1.5;
   background-color: #ffebf5;
+  margin: 0;
 }
 header {
   top: 0;
   position: sticky;
   background-color: white;
-  padding: 5px 10px;
+  padding: 11px 21px;
   box-shadow: 0 2px 5px #ff96cb;
  display: flex;
  justify-content: space-between;
@@ -83,3 +84,7 @@ body.dark footer {
 	background: black;
 	color: white;
 }  
+img {
+  max-width: 100%;
+  height: auto;
+}
