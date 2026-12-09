@@ -155,3 +155,6 @@ img {
   box-sizing: border-box;
   text-align: left;
 }
+.home-pros {
+  background-color: yellow !important;
+}
