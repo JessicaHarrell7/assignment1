@@ -111,6 +111,11 @@ img {
   object-fit: cover;
 }
 
+.home-pros ul {
+  text-align: left;
+  align-self: flex-start;
+}
+
 @media (max-width: 767px) {
   header {
     flex-wrap: wrap;
